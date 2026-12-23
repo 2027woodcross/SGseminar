@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>1월 교회 세미나 안내</title>
-<meta property="og:title" content="1월 교회 세미나 안내">
-<meta property="og:description" content="1월 15일부터 시작합니다. 일정과 광고를 확인하세요.">
+<title>2027 SG세미나 안내</title>
+<meta property="og:title" content="2027 SG세미나 안내">
+<meta property="og:description" content="성경적 세계관. 1월 15일(금)~17일(주일), 강사 우성환 목사">
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--bg:#f5f7fb;--ink:#182342;--sub:#56607a;--line:#cfd6e6;--hero:#1d2b57;--light:#ffd978}
@@ -19,13 +19,16 @@ header{background:var(--hero);color:#fff;text-align:center;padding:48px 0 0}
 h1{font-size:clamp(28px,7vw,46px);margin:8px 0}
 .arch{width:min(300px,80%);margin:32px auto 0;padding:48px 12px 28px;background:var(--light);color:#1d2b57;border-radius:999px 999px 0 0}
 .date{font-size:clamp(56px,18vw,84px)}
-nav{display:flex;justify-content:center;gap:28px;padding:14px;border-bottom:1px solid var(--line)}
+nav{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;padding:14px;border-bottom:1px solid var(--line)}
 nav a{color:var(--ink);font-weight:700;text-decoration:none}
 section{padding-top:48px}
 h2{font-size:26px;margin-bottom:12px}
 li{list-style:none;display:flex;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
 li b{flex:0 0 7.5em}
 small{display:block;color:var(--sub);font-size:15px}
+blockquote{padding:20px;border-left:4px solid var(--light)}
+#slogan{white-space:pre-line}
+small{white-space:pre-line}
 footer{margin-top:56px;padding:24px;text-align:center;color:var(--sub);border-top:1px solid var(--line)}
 </style>
 </head>
@@ -36,42 +39,48 @@ footer{margin-top:56px;padding:24px;text-align:center;color:var(--sub);border-to
   <p id="slogan"></p>
   <div class="arch"><div class="date">1.15</div><p>2027년 금요일부터</p><p><b id="dday"></b></p></div>
 </header>
-<nav><a href="#about">안내</a><a href="#schedule">일정</a><a href="#news">광고</a><a href="#place">오시는 길</a></nav>
+<nav><a href="#about">안내</a><a href="#word">말씀</a><a href="#schedule">일정</a><a href="#news">광고</a><a href="#place">장소</a></nav>
 <main class="wrap">
-  <section id="about"><h2>세미나 안내</h2><p id="intro"></p></section>
+  <section id="about"><h2>세미나 안내</h2><p id="intro"></p><ul id="goals"></ul></section>
+  <section id="word"><h2>주제 말씀</h2><blockquote>기도하여 이르되 여호와여 원하건대 그의 눈을 열어서 보게 하옵소서 하니 여호와께서 그 청년의 눈을 여시매 그가 보니 불말과 불병거가 산에 가득하여 엘리사를 둘렀더라<small>열왕기하 6:17</small></blockquote></section>
   <section id="schedule"><h2>세미나 일정</h2><ul id="days"></ul></section>
   <section id="news"><h2>광고</h2><ul id="notices"></ul></section>
-  <section id="place"><h2>오시는 길</h2><ul id="info"></ul></section>
+  <section id="place"><h2>장소와 문의</h2><ul id="info"></ul></section>
 </main>
 <footer>누구나 오셔서 함께하실 수 있습니다.</footer>
 
 <script>
 // ▼▼▼ 여기의 따옴표 안 글자만 바꾸면 됩니다 ▼▼▼
 const site = {
-  church: "○○교회",
-  title: "새해 말씀 세미나",
-  slogan: "세미나 주제를 여기에 적어 주세요",
-  intro: "새해를 말씀으로 시작하는 시간입니다. 강사 소개와 세미나 내용을 여기에 적어 주세요.",
-  endDate: "2027-01-17",   // 마지막 날
-  days: [  // [날짜와 시간, 제목, 설명] (아래는 예시)
-    ["15일(금) 19:30", "첫째 날", "강의 제목과 강사"],
-    ["16일(토) 19:00", "둘째 날", "강의 제목과 강사"],
-    ["17일(주일) 14:00", "셋째 날", "강의 제목과 강사"]
+  church: "나무십자가교회",
+  title: "2027 SG세미나",
+  slogan: "“여호와여 원하건대 눈을 열어서 보게 하옵소서!”\n부제: 성경적 세계관",
+  intro: "거룩한 사귐이 되기 위해 보는 관점을 올바르게 합니다.",
+  endDate: "2027-01-17",
+  goals: [
+    ["목표 1", "강의를 통하여 성도들이 성경적 세계관을 알게 합니다.", ""],
+    ["목표 2", "올바른 관점으로 하나님을 바라보고 사귐을 합니다.", ""],
+    ["목표 3", "하나님의 관점으로 이웃과 사귐을 합니다.", ""]
   ],
-  notices: [ // [구분, 내용, 설명]
-    ["참가 안내", "참가비는 추후 안내", "신청 방법을 적어 주세요"],
-    ["준비물", "성경과 필기도구", ""]
+  days: [
+    ["15일(금)", "오후 강의", "4시간 (시작 시각 추후 안내)"],
+    ["16일(토)", "오전·오후 강의", "오전 3시간, 오후 4시간 (시작 시각 추후 안내)"],
+    ["17일(주일)", "주일 예배", ""]
+  ],
+  notices: [
+    ["일시", "2027년 1월 15일(금) ~ 17일(주일)", ""],
+    ["강사", "우성환 목사", "현 예수전도단 DTS 강사\n좋은나무교회 담임목사"],
+    ["강의 시간", "총 11시간", ""]
   ],
   info: [
-    ["장소", "○○교회 본당", ""],
-    ["주소", "교회 주소를 적어 주세요", ""],
-    ["문의", "교회 전화번호", ""]
+    ["장소", "나무십자가교회 본당", ""],
+    ["문의", "디렉터 김명중 집사", "부디렉터 신영철 집사"]
   ]
 };
 // ▲▲▲ 여기까지 ▲▲▲
 
 for (const k of ["church","title","slogan","intro"]) document.getElementById(k).textContent = site[k];
-for (const k of ["days","notices","info"]) {
+for (const k of ["goals","days","notices","info"]) {
   for (const [a,b,c] of site[k]) {
     const li = document.createElement("li"), tag = document.createElement("b"),
           box = document.createElement("div"), note = document.createElement("small");
